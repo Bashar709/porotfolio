@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bashar Mohamad | Portfolio</title>
     <meta
@@ -15,13 +16,7 @@
       content="Portfolio til Bashar Mohamad — Bachelorstudent i informasjonsteknologi ved Høgskulen på Vestlandet."
     />
     <meta property="og:type" content="website" />
-    <script>
-      (function () {
-        var isLight = localStorage.getItem('theme') === 'light';
-        document.documentElement.classList.toggle('light', isLight);
-        document.documentElement.classList.toggle('dark', !isLight);
-      })();
-    </script>
+    <script src="/theme.js"></script>
   </head>
   <body>
     <div id="root"></div>
